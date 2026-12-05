@@ -66,7 +66,7 @@ AR-Educational-Learning-System/
 │   ├── schema.sql
 │   └── sample-data.sql
 ├── docs/
-│   └── screenshots/       # Application screenshots shown below
+│          # Application screenshots shown below
 └── src/
     └── main/
         ├── java/com/areducation/
