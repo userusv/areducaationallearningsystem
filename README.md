@@ -15,31 +15,31 @@ AR resource records support the resource types `IMAGE`, `MODEL_3D`, `VIDEO`, and
 
 ### Landing page
 
-![AR Learning System landing page](docs/screenshots/landing.jpg)
+![AR Learning System landing page](docs/landing.jpg)
 
 ### Student registration
 
-![Student registration page](docs/screenshots/register.jpg)
+![Student registration page](docs/register.jpg)
 
 ### Login
 
-![Login page](docs/screenshots/login.jpg)
+![Login page](docs/login.jpg)
 
 ### Teacher dashboard
 
-![Teacher dashboard with course cards](docs/screenshots/teacher.jpg)
+![Teacher dashboard with course cards](docs/teacher.jpg)
 
 ### Course creation
 
-![Create new course form](docs/screenshots/course.jpg)
+![Create new course form](docs/course.jpg)
 
 ### Interactive 3D learning resource
 
-![Interactive 3D human heart model](docs/screenshots/heart.jpg)
+![Interactive 3D human heart model](docs/heart.jpg)
 
 ### Administrator dashboard
 
-![Administrator dashboard with sensitive account details obscured](docs/screenshots/admin.jpg)
+![Administrator dashboard with sensitive account details obscured](docs/admin.jpg)
 
 ## 2. Technology requirements
 
